@@ -1,0 +1,14 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj.user
+
+# Resultados generados (opcional, descomentar si no se quieren versionar)
+# 03_Results/Plots/*
+# 03_Results/ProcessedData/*
+
+.DS_Store
+.Rproj.user
+.httr-oauth
+.quarto
