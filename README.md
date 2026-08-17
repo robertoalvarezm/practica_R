@@ -4,7 +4,7 @@ Proyecto de R con estructura estándar para análisis reproducible.
 
 ## Estructura
 
-```
+```         
 practica_R/
 ├── practica_R.Rproj
 ├── 01_RawData/
@@ -28,6 +28,6 @@ Contiene valores `NA` distribuidos de forma arbitraria en las columnas numérica
 
 ## Uso
 
-1. Abre `practica_R.Rproj` en RStudio.
-2. Corre `02_Scripts/boxplot_colores.R`.
-3. Revisa los boxplots en `03_Results/Plots/` y los datos sin NA en `03_Results/ProcessedData/`.
+1.  Abre `practica_R.Rproj` en RStudio.
+2.  Corre `02_Scripts/boxplot_colores.R`.
+3.  Revisa los boxplots en `03_Results/Plots/` y los datos sin NA en `03_Results/ProcessedData/`.

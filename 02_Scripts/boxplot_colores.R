@@ -29,9 +29,33 @@ colores_grupo <- c(
 # --- 3. Boxplot: Var1_Abundancia por Grupo -----------------------------
 # na.action = na.omit para ignorar filas con NA en esta variable
 
+
 png("03_Results/Plots/boxplot_Var1_Abundancia_por_Grupo.png",
     width = 1200, height = 900, res = 150)
 
+boxplot(Var1_Abundancia ~ Grupo,
+        data = datos,
+        col = colores_grupo[levels(datos$Grupo)],
+        main = "Abundancia por grupo experimental",
+        xlab = "Grupo",
+        ylab = "Var1_Abundancia",
+        border = "gray30",
+        outline = TRUE,
+        na.action = na.omit)
+
+# Agregar los puntos individuales (jitter) para ver la dispersion real
+stripchart(Var1_Abundancia ~ Grupo,
+           data = datos,
+           vertical = TRUE,
+           method = "jitter",
+           pch = 19,
+           col = adjustcolor("black", alpha.f = 0.4),
+           add = TRUE)
+
+dev.off()
+
+
+pdf("03_Results/Plots/la_misma.pdf")
 boxplot(Var1_Abundancia ~ Grupo,
         data = datos,
         col = colores_grupo[levels(datos$Grupo)],
